@@ -1,0 +1,6 @@
+.reasonix/
+node_modules/
+tests/
+*.log
+*.html
+*.md
